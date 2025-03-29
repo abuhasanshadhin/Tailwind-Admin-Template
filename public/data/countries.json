@@ -1,0 +1,1142 @@
+[
+    {
+        "country": "Afghanistan",
+        "currency": "AFN",
+        "symbol": "؋",
+        "language": "Pashto"
+    },
+    {
+        "country": "Albania",
+        "currency": "ALL",
+        "symbol": "L",
+        "language": "Albanian"
+    },
+    {
+        "country": "Algeria",
+        "currency": "DZD",
+        "symbol": "د.ج",
+        "language": "Arabic"
+    },
+    {
+        "country": "Andorra",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Catalan"
+    },
+    {
+        "country": "Angola",
+        "currency": "AOA",
+        "symbol": "Kz",
+        "language": "Portuguese"
+    },
+    {
+        "country": "Argentina",
+        "currency": "ARS",
+        "symbol": "$",
+        "language": "Spanish"
+    },
+    {
+        "country": "Armenia",
+        "currency": "AMD",
+        "symbol": "֏",
+        "language": "Armenian"
+    },
+    {
+        "country": "Australia",
+        "currency": "AUD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Austria",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "German"
+    },
+    {
+        "country": "Azerbaijan",
+        "currency": "AZN",
+        "symbol": "₼",
+        "language": "Azerbaijani"
+    },
+    {
+        "country": "Bahamas",
+        "currency": "BSD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Bahrain",
+        "currency": "BHD",
+        "symbol": ".د.ب",
+        "language": "Arabic"
+    },
+    {
+        "country": "Bangladesh",
+        "currency": "BDT",
+        "symbol": "৳",
+        "language": "Bengali"
+    },
+    {
+        "country": "Barbados",
+        "currency": "BBD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Belarus",
+        "currency": "BYN",
+        "symbol": "Br",
+        "language": "Belarusian"
+    },
+    {
+        "country": "Belgium",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Dutch"
+    },
+    {
+        "country": "Belize",
+        "currency": "BZD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Benin",
+        "currency": "XOF",
+        "symbol": "CFA",
+        "language": "French"
+    },
+    {
+        "country": "Bhutan",
+        "currency": "BTN",
+        "symbol": "Nu.",
+        "language": "Dzongkha"
+    },
+    {
+        "country": "Bolivia",
+        "currency": "BOB",
+        "symbol": "Bs.",
+        "language": "Spanish"
+    },
+    {
+        "country": "Bosnia and Herzegovina",
+        "currency": "BAM",
+        "symbol": "KM",
+        "language": "Bosnian"
+    },
+    {
+        "country": "Botswana",
+        "currency": "BWP",
+        "symbol": "P",
+        "language": "English"
+    },
+    {
+        "country": "Brazil",
+        "currency": "BRL",
+        "symbol": "$",
+        "language": "Portuguese"
+    },
+    {
+        "country": "Brunei",
+        "currency": "BND",
+        "symbol": "$",
+        "language": "Malay"
+    },
+    {
+        "country": "Bulgaria",
+        "currency": "BGN",
+        "symbol": "лв",
+        "language": "Bulgarian"
+    },
+    {
+        "country": "Burkina Faso",
+        "currency": "XOF",
+        "symbol": "CFA",
+        "language": "French"
+    },
+    {
+        "country": "Burundi",
+        "currency": "BIF",
+        "symbol": "FBu",
+        "language": "Kirundi"
+    },
+    {
+        "country": "Cambodia",
+        "currency": "KHR",
+        "symbol": "៛",
+        "language": "Khmer"
+    },
+    {
+        "country": "Cameroon",
+        "currency": "XAF",
+        "symbol": "FCFA",
+        "language": "French"
+    },
+    {
+        "country": "Canada",
+        "currency": "CAD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Cape Verde",
+        "currency": "CVE",
+        "symbol": "Esc",
+        "language": "Portuguese"
+    },
+    {
+        "country": "Central African Republic",
+        "currency": "XAF",
+        "symbol": "FCFA",
+        "language": "French"
+    },
+    {
+        "country": "Chad",
+        "currency": "XAF",
+        "symbol": "FCFA",
+        "language": "Arabic"
+    },
+    {
+        "country": "Chile",
+        "currency": "CLP",
+        "symbol": "$",
+        "language": "Spanish"
+    },
+    {
+        "country": "China",
+        "currency": "CNY",
+        "symbol": "¥",
+        "language": "Mandarin"
+    },
+    {
+        "country": "Colombia",
+        "currency": "COP",
+        "symbol": "$",
+        "language": "Spanish"
+    },
+    {
+        "country": "Comoros",
+        "currency": "KMF",
+        "symbol": "CF",
+        "language": "Comorian"
+    },
+    {
+        "country": "Congo",
+        "currency": "XAF",
+        "symbol": "FCFA",
+        "language": "French"
+    },
+    {
+        "country": "Costa Rica",
+        "currency": "CRC",
+        "symbol": "₡",
+        "language": "Spanish"
+    },
+    {
+        "country": "Croatia",
+        "currency": "HRK",
+        "symbol": "kn",
+        "language": "Croatian"
+    },
+    {
+        "country": "Cuba",
+        "currency": "CUP",
+        "symbol": "₱",
+        "language": "Spanish"
+    },
+    {
+        "country": "Cyprus",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Greek"
+    },
+    {
+        "country": "Czech Republic",
+        "currency": "CZK",
+        "symbol": "Kč",
+        "language": "Czech"
+    },
+    {
+        "country": "Denmark",
+        "currency": "DKK",
+        "symbol": "kr",
+        "language": "Danish"
+    },
+    {
+        "country": "Djibouti",
+        "currency": "DJF",
+        "symbol": "Fdj",
+        "language": "Arabic"
+    },
+    {
+        "country": "Dominican Republic",
+        "currency": "DOP",
+        "symbol": "$",
+        "language": "Spanish"
+    },
+    {
+        "country": "Ecuador",
+        "currency": "USD",
+        "symbol": "$",
+        "language": "Spanish"
+    },
+    {
+        "country": "Egypt",
+        "currency": "EGP",
+        "symbol": "E£",
+        "language": "Arabic"
+    },
+    {
+        "country": "El Salvador",
+        "currency": "USD",
+        "symbol": "$",
+        "language": "Spanish"
+    },
+    {
+        "country": "Equatorial Guinea",
+        "currency": "XAF",
+        "symbol": "FCFA",
+        "language": "Spanish"
+    },
+    {
+        "country": "Eritrea",
+        "currency": "ERN",
+        "symbol": "Nfk",
+        "language": "Tigrinya"
+    },
+    {
+        "country": "Estonia",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Estonian"
+    },
+    {
+        "country": "Eswatini",
+        "currency": "SZL",
+        "symbol": "E",
+        "language": "Swazi"
+    },
+    {
+        "country": "Ethiopia",
+        "currency": "ETB",
+        "symbol": "Br",
+        "language": "Amharic"
+    },
+    {
+        "country": "Fiji",
+        "currency": "FJD",
+        "symbol": "$",
+        "language": "Fijian"
+    },
+    {
+        "country": "Finland",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Finnish"
+    },
+    {
+        "country": "France",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "French"
+    },
+    {
+        "country": "Gabon",
+        "currency": "XAF",
+        "symbol": "FCFA",
+        "language": "French"
+    },
+    {
+        "country": "Gambia",
+        "currency": "GMD",
+        "symbol": "D",
+        "language": "English"
+    },
+    {
+        "country": "Georgia",
+        "currency": "GEL",
+        "symbol": "₾",
+        "language": "Georgian"
+    },
+    {
+        "country": "Germany",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "German"
+    },
+    {
+        "country": "Ghana",
+        "currency": "GHS",
+        "symbol": "₵",
+        "language": "English"
+    },
+    {
+        "country": "Greece",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Greek"
+    },
+    {
+        "country": "Grenada",
+        "currency": "XCD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Guatemala",
+        "currency": "GTQ",
+        "symbol": "Q",
+        "language": "Spanish"
+    },
+    {
+        "country": "Guinea",
+        "currency": "GNF",
+        "symbol": "FG",
+        "language": "French"
+    },
+    {
+        "country": "Guyana",
+        "currency": "GYD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Haiti",
+        "currency": "HTG",
+        "symbol": "G",
+        "language": "Haitian Creole"
+    },
+    {
+        "country": "Honduras",
+        "currency": "HNL",
+        "symbol": "L",
+        "language": "Spanish"
+    },
+    {
+        "country": "Hungary",
+        "currency": "HUF",
+        "symbol": "Ft",
+        "language": "Hungarian"
+    },
+    {
+        "country": "Iceland",
+        "currency": "ISK",
+        "symbol": "kr",
+        "language": "Icelandic"
+    },
+    {
+        "country": "India",
+        "currency": "INR",
+        "symbol": "₹",
+        "language": "Hindi"
+    },
+    {
+        "country": "Indonesia",
+        "currency": "IDR",
+        "symbol": "Rp",
+        "language": "Indonesian"
+    },
+    {
+        "country": "Iran",
+        "currency": "IRR",
+        "symbol": "﷼",
+        "language": "Persian"
+    },
+    {
+        "country": "Iraq",
+        "currency": "IQD",
+        "symbol": "د.ع",
+        "language": "Arabic"
+    },
+    {
+        "country": "Ireland",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Irish"
+    },
+    {
+        "country": "Italy",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Italian"
+    },
+    {
+        "country": "Jamaica",
+        "currency": "JMD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Japan",
+        "currency": "JPY",
+        "symbol": "¥",
+        "language": "Japanese"
+    },
+    {
+        "country": "Jordan",
+        "currency": "JOD",
+        "symbol": "د.ا",
+        "language": "Arabic"
+    },
+    {
+        "country": "Kazakhstan",
+        "currency": "KZT",
+        "symbol": "₸",
+        "language": "Kazakh"
+    },
+    {
+        "country": "Kenya",
+        "currency": "KES",
+        "symbol": "KSh",
+        "language": "English"
+    },
+    {
+        "country": "Kiribati",
+        "currency": "AUD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Kuwait",
+        "currency": "KWD",
+        "symbol": "د.ك",
+        "language": "Arabic"
+    },
+    {
+        "country": "Kyrgyzstan",
+        "currency": "KGS",
+        "symbol": "с",
+        "language": "Kyrgyz"
+    },
+    {
+        "country": "Laos",
+        "currency": "LAK",
+        "symbol": "₭",
+        "language": "Lao"
+    },
+    {
+        "country": "Latvia",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Latvian"
+    },
+    {
+        "country": "Lebanon",
+        "currency": "LBP",
+        "symbol": "ل.ل",
+        "language": "Arabic"
+    },
+    {
+        "country": "Lesotho",
+        "currency": "LSL",
+        "symbol": "L",
+        "language": "Sesotho"
+    },
+    {
+        "country": "Liberia",
+        "currency": "LRD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Libya",
+        "currency": "LYD",
+        "symbol": "ل.د",
+        "language": "Arabic"
+    },
+    {
+        "country": "Liechtenstein",
+        "currency": "CHF",
+        "symbol": "Fr",
+        "language": "German"
+    },
+    {
+        "country": "Lithuania",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Lithuanian"
+    },
+    {
+        "country": "Luxembourg",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Luxembourgish"
+    },
+    {
+        "country": "Madagascar",
+        "currency": "MGA",
+        "symbol": "Ar",
+        "language": "Malagasy"
+    },
+    {
+        "country": "Malawi",
+        "currency": "MWK",
+        "symbol": "MK",
+        "language": "English"
+    },
+    {
+        "country": "Malaysia",
+        "currency": "MYR",
+        "symbol": "RM",
+        "language": "Malay"
+    },
+    {
+        "country": "Maldives",
+        "currency": "MVR",
+        "symbol": "Rf",
+        "language": "Dhivehi"
+    },
+    {
+        "country": "Mali",
+        "currency": "XOF",
+        "symbol": "CFA",
+        "language": "French"
+    },
+    {
+        "country": "Malta",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Maltese"
+    },
+    {
+        "country": "Marshall Islands",
+        "currency": "USD",
+        "symbol": "$",
+        "language": "Marshallese"
+    },
+    {
+        "country": "Mauritania",
+        "currency": "MRU",
+        "symbol": "UM",
+        "language": "Arabic"
+    },
+    {
+        "country": "Mauritius",
+        "currency": "MUR",
+        "symbol": "₨",
+        "language": "English"
+    },
+    {
+        "country": "Mexico",
+        "currency": "MXN",
+        "symbol": "$",
+        "language": "Spanish"
+    },
+    {
+        "country": "Micronesia",
+        "currency": "USD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Moldova",
+        "currency": "MDL",
+        "symbol": "L",
+        "language": "Romanian"
+    },
+    {
+        "country": "Monaco",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "French"
+    },
+    {
+        "country": "Mongolia",
+        "currency": "MNT",
+        "symbol": "₮",
+        "language": "Mongolian"
+    },
+    {
+        "country": "Montenegro",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Montenegrin"
+    },
+    {
+        "country": "Morocco",
+        "currency": "MAD",
+        "symbol": "د.م.‏",
+        "language": "Arabic"
+    },
+    {
+        "country": "Mozambique",
+        "currency": "MZN",
+        "symbol": "MT",
+        "language": "Portuguese"
+    },
+    {
+        "country": "Myanmar",
+        "currency": "MMK",
+        "symbol": "K",
+        "language": "Burmese"
+    },
+    {
+        "country": "Namibia",
+        "currency": "NAD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Nauru",
+        "currency": "AUD",
+        "symbol": "$",
+        "language": "Nauruan"
+    },
+    {
+        "country": "Nepal",
+        "currency": "NPR",
+        "symbol": "₨",
+        "language": "Nepali"
+    },
+    {
+        "country": "Netherlands",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Dutch"
+    },
+    {
+        "country": "New Zealand",
+        "currency": "NZD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Nicaragua",
+        "currency": "NIO",
+        "symbol": "C$",
+        "language": "Spanish"
+    },
+    {
+        "country": "Niger",
+        "currency": "XOF",
+        "symbol": "CFA",
+        "language": "French"
+    },
+    {
+        "country": "Nigeria",
+        "currency": "NGN",
+        "symbol": "₦",
+        "language": "English"
+    },
+    {
+        "country": "North Korea",
+        "currency": "KPW",
+        "symbol": "₩",
+        "language": "Korean"
+    },
+    {
+        "country": "North Macedonia",
+        "currency": "MKD",
+        "symbol": "ден",
+        "language": "Macedonian"
+    },
+    {
+        "country": "Norway",
+        "currency": "NOK",
+        "symbol": "kr",
+        "language": "Norwegian"
+    },
+    {
+        "country": "Oman",
+        "currency": "OMR",
+        "symbol": "ر.ع.‏",
+        "language": "Arabic"
+    },
+    {
+        "country": "Pakistan",
+        "currency": "PKR",
+        "symbol": "₨",
+        "language": "Urdu"
+    },
+    {
+        "country": "Palau",
+        "currency": "USD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Palestine",
+        "currency": "ILS",
+        "symbol": "₪",
+        "language": "Arabic"
+    },
+    {
+        "country": "Panama",
+        "currency": "PAB",
+        "symbol": "B/.",
+        "language": "Spanish"
+    },
+    {
+        "country": "Papua New Guinea",
+        "currency": "PGK",
+        "symbol": "K",
+        "language": "Tok Pisin"
+    },
+    {
+        "country": "Paraguay",
+        "currency": "PYG",
+        "symbol": "₲",
+        "language": "Spanish"
+    },
+    {
+        "country": "Peru",
+        "currency": "PEN",
+        "symbol": "S/",
+        "language": "Spanish"
+    },
+    {
+        "country": "Philippines",
+        "currency": "PHP",
+        "symbol": "₱",
+        "language": "Filipino"
+    },
+    {
+        "country": "Poland",
+        "currency": "PLN",
+        "symbol": "zł",
+        "language": "Polish"
+    },
+    {
+        "country": "Portugal",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Portuguese"
+    },
+    {
+        "country": "Qatar",
+        "currency": "QAR",
+        "symbol": "ر.ق.‏",
+        "language": "Arabic"
+    },
+    {
+        "country": "Romania",
+        "currency": "RON",
+        "symbol": "lei",
+        "language": "Romanian"
+    },
+    {
+        "country": "Russia",
+        "currency": "RUB",
+        "symbol": "₽",
+        "language": "Russian"
+    },
+    {
+        "country": "Rwanda",
+        "currency": "RWF",
+        "symbol": "FRw",
+        "language": "Kinyarwanda"
+    },
+    {
+        "country": "Saint Kitts and Nevis",
+        "currency": "XCD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Saint Lucia",
+        "currency": "XCD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Saint Vincent",
+        "currency": "XCD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Samoa",
+        "currency": "WST",
+        "symbol": "T",
+        "language": "Samoan"
+    },
+    {
+        "country": "San Marino",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Italian"
+    },
+    {
+        "country": "Sao Tome and Principe",
+        "currency": "STN",
+        "symbol": "Db",
+        "language": "Portuguese"
+    },
+    {
+        "country": "Saudi Arabia",
+        "currency": "SAR",
+        "symbol": "ر.س.‏",
+        "language": "Arabic"
+    },
+    {
+        "country": "Senegal",
+        "currency": "XOF",
+        "symbol": "CFA",
+        "language": "French"
+    },
+    {
+        "country": "Serbia",
+        "currency": "RSD",
+        "symbol": "дин",
+        "language": "Serbian"
+    },
+    {
+        "country": "Seychelles",
+        "currency": "SCR",
+        "symbol": "₨",
+        "language": "Seychellois Creole"
+    },
+    {
+        "country": "Sierra Leone",
+        "currency": "SLL",
+        "symbol": "Le",
+        "language": "English"
+    },
+    {
+        "country": "Singapore",
+        "currency": "SGD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Slovakia",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Slovak"
+    },
+    {
+        "country": "Slovenia",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Slovene"
+    },
+    {
+        "country": "Solomon Islands",
+        "currency": "SBD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Somalia",
+        "currency": "SOS",
+        "symbol": "S",
+        "language": "Somali"
+    },
+    {
+        "country": "South Africa",
+        "currency": "ZAR",
+        "symbol": "R",
+        "language": "Afrikaans"
+    },
+    {
+        "country": "South Korea",
+        "currency": "KRW",
+        "symbol": "₩",
+        "language": "Korean"
+    },
+    {
+        "country": "South Sudan",
+        "currency": "SSP",
+        "symbol": "£",
+        "language": "English"
+    },
+    {
+        "country": "Spain",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Spanish"
+    },
+    {
+        "country": "Sri Lanka",
+        "currency": "LKR",
+        "symbol": "₨",
+        "language": "Sinhala"
+    },
+    {
+        "country": "Sudan",
+        "currency": "SDG",
+        "symbol": "ج.س.‏",
+        "language": "Arabic"
+    },
+    {
+        "country": "Suriname",
+        "currency": "SRD",
+        "symbol": "$",
+        "language": "Dutch"
+    },
+    {
+        "country": "Sweden",
+        "currency": "SEK",
+        "symbol": "kr",
+        "language": "Swedish"
+    },
+    {
+        "country": "Switzerland",
+        "currency": "CHF",
+        "symbol": "CHF",
+        "language": "German"
+    },
+    {
+        "country": "Syria",
+        "currency": "SYP",
+        "symbol": "£",
+        "language": "Arabic"
+    },
+    {
+        "country": "Taiwan",
+        "currency": "TWD",
+        "symbol": "NT$",
+        "language": "Mandarin"
+    },
+    {
+        "country": "Tajikistan",
+        "currency": "TJS",
+        "symbol": "ЅМ",
+        "language": "Tajik"
+    },
+    {
+        "country": "Tanzania",
+        "currency": "TZS",
+        "symbol": "TSh",
+        "language": "Swahili"
+    },
+    {
+        "country": "Thailand",
+        "currency": "THB",
+        "symbol": "฿",
+        "language": "Thai"
+    },
+    {
+        "country": "Timor-Leste",
+        "currency": "USD",
+        "symbol": "$",
+        "language": "Tetum"
+    },
+    {
+        "country": "Togo",
+        "currency": "XOF",
+        "symbol": "CFA",
+        "language": "French"
+    },
+    {
+        "country": "Tonga",
+        "currency": "TOP",
+        "symbol": "T$",
+        "language": "Tongan"
+    },
+    {
+        "country": "Trinidad and Tobago",
+        "currency": "TTD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Tunisia",
+        "currency": "TND",
+        "symbol": "د.ت.‏",
+        "language": "Arabic"
+    },
+    {
+        "country": "Turkey",
+        "currency": "TRY",
+        "symbol": "₺",
+        "language": "Turkish"
+    },
+    {
+        "country": "Turkmenistan",
+        "currency": "TMT",
+        "symbol": "m",
+        "language": "Turkmen"
+    },
+    {
+        "country": "Tuvalu",
+        "currency": "AUD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Uganda",
+        "currency": "UGX",
+        "symbol": "USh",
+        "language": "English"
+    },
+    {
+        "country": "Ukraine",
+        "currency": "UAH",
+        "symbol": "₴",
+        "language": "Ukrainian"
+    },
+    {
+        "country": "United Arab Emirates",
+        "currency": "AED",
+        "symbol": "د.إ.‏",
+        "language": "Arabic"
+    },
+    {
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "symbol": "£",
+        "language": "English"
+    },
+    {
+        "country": "United States",
+        "currency": "USD",
+        "symbol": "$",
+        "language": "English"
+    },
+    {
+        "country": "Uruguay",
+        "currency": "UYU",
+        "symbol": "$U",
+        "language": "Spanish"
+    },
+    {
+        "country": "Uzbekistan",
+        "currency": "UZS",
+        "symbol": "сум",
+        "language": "Uzbek"
+    },
+    {
+        "country": "Vanuatu",
+        "currency": "VUV",
+        "symbol": "VT",
+        "language": "Bislama"
+    },
+    {
+        "country": "Vatican City",
+        "currency": "EUR",
+        "symbol": "€",
+        "language": "Latin"
+    },
+    {
+        "country": "Venezuela",
+        "currency": "VES",
+        "symbol": "Bs.",
+        "language": "Spanish"
+    },
+    {
+        "country": "Vietnam",
+        "currency": "VND",
+        "symbol": "₫",
+        "language": "Vietnamese"
+    },
+    {
+        "country": "Yemen",
+        "currency": "YER",
+        "symbol": "﷼",
+        "language": "Arabic"
+    },
+    {
+        "country": "Zambia",
+        "currency": "ZMW",
+        "symbol": "K",
+        "language": "English"
+    },
+    {
+        "country": "Zimbabwe",
+        "currency": "ZWL",
+        "symbol": "$",
+        "language": "English"
+    }
+]

@@ -1,0 +1,166 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source "../**/*.blade.php";
+@source "../**/*.js";
+@source "../**/*.vue";
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+body {
+    font-family: 'Roboto', serif;
+}
+
+/* theme css */
+
+@config "../../../tailwind.config.js";
+
+@layer base {
+    body {
+        @apply relative z-1 bg-gray-50 font-outfit text-base font-normal;
+    }
+}
+
+@layer components {
+    .menu-item {
+        @apply relative flex items-center gap-3 rounded-lg px-3 py-2.5 text-theme-sm font-medium;
+    }
+
+    .menu-item-active {
+        @apply bg-primary text-white;
+    }
+
+    .menu-item-inactive {
+        @apply text-gray-300 hover:bg-white/5 hover:text-gray-300;
+    }
+
+    .menu-item-icon-active {
+        @apply fill-brand-400;
+    }
+
+    .menu-item-icon-inactive {
+        @apply fill-gray-400 group-hover:fill-gray-300;
+    }
+
+    .menu-item-arrow {
+        @apply absolute right-2.5 top-1/2 -translate-y-1/2;
+    }
+
+    .menu-item-arrow-active {
+        @apply rotate-180 stroke-brand-500 dark:stroke-brand-400;
+    }
+
+    .menu-item-arrow-inactive {
+        @apply stroke-gray-500 group-hover:stroke-gray-700 dark:stroke-gray-400 dark:group-hover:stroke-gray-300;
+    }
+
+    .menu-dropdown-item {
+        @apply relative flex items-center gap-3 rounded-lg px-3 py-2.5 text-theme-sm font-medium;
+    }
+
+    .menu-dropdown-item-active {
+        @apply bg-primary text-white;
+    }
+
+    .menu-dropdown-item-inactive {
+        @apply text-gray-300 hover:bg-white/5;
+    }
+
+    .menu-dropdown-badge {
+        @apply block rounded-full px-2.5 py-0.5 text-xs font-medium uppercase text-brand-500 dark:text-brand-400;
+    }
+
+    .menu-dropdown-badge-active {
+        @apply bg-brand-100 dark:bg-brand-500/20;
+    }
+
+    .menu-dropdown-badge-inactive {
+        @apply bg-brand-50 group-hover:bg-brand-100 dark:bg-brand-500/15 dark:group-hover:bg-brand-500/20;
+    }
+}
+
+@layer utilities {
+
+    /* Chrome, Safari and Opera */
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        /* IE and Edge */
+        scrollbar-width: none;
+        /* Firefox */
+    }
+
+    .custom-scrollbar::-webkit-scrollbar {
+        @apply size-1.5;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-track {
+        @apply rounded-full;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+        @apply rounded-full bg-gray-200 dark:bg-gray-700;
+    }
+
+    /* For Remove Date Icon */
+    input[type="date"]::-webkit-inner-spin-button,
+    input[type="time"]::-webkit-inner-spin-button,
+    input[type="date"]::-webkit-calendar-picker-indicator,
+    input[type="time"]::-webkit-calendar-picker-indicator {
+        display: none;
+        -webkit-appearance: none;
+    }
+}
+
+.sidebar:hover {
+    width: 290px;
+}
+
+.sidebar:hover .logo {
+    display: block;
+}
+
+.sidebar:hover .logo-icon {
+    display: none;
+}
+
+.sidebar:hover .menu-group-title {
+    display: block;
+}
+
+.sidebar:hover .menu-group-icon {
+    display: none;
+}
+
+.sidebar:hover .menu-item-text {
+    display: inline;
+}
+
+.sidebar:hover .menu-item-arrow {
+    display: block;
+}
+
+.sidebar:hover .menu-dropdown {
+    display: flex;
+}
+
+.multiselect__option {
+    @apply !text-[13px];
+}
+
+.multiselect__input::placeholder {
+    @apply !text-sm;
+}
+
+.multiselect__tag,
+.multiselect__option--highlight,
+.multiselect__option--highlight::after {
+    @apply !bg-primary;
+}
